@@ -1,4 +1,4 @@
-![scr1pt0x · Senior Fullstack Developer / AI Engineer](assets/header.svg)
+![scr1pt0x · Senior Software Engineer / AI Engineer](assets/header.svg)
 
 [Русский](README.md) · **English** &nbsp; | &nbsp; [Telegram](https://t.me/scr1pt0x) · [Repositories](https://github.com/scr1pt0x?tab=repositories)
 
