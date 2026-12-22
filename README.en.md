@@ -15,9 +15,11 @@ I’ve been building software for businesses since 2015. I take projects from re
 - **Infrastructure** — Linux, Docker Compose
 - **Networking** — TCP/IP, DNS, VLAN, Wireshark
 
-## AI and voice interfaces
+## AI and large language models
 
-**AI Kiosk** — I built and deployed a voice-enabled retail kiosk. Customers describe a product in their own words. The kiosk asks follow-up questions, displays matching items and reads the answer aloud. I used Python, Flask, JavaScript, speech recognition and speech synthesis.
+I work with large language models (LLMs) and AI agents. I use RAG to retrieve information from knowledge bases, LangChain to build request processing pipelines and MCP to connect external tools.
+
+**AI Kiosk** — I built and deployed a voice-enabled retail kiosk. I integrated Yandex SpeechKit for speech recognition and synthesis and implemented full-text catalog search with SQLite FTS5. The kiosk asks follow-up questions, displays matching products and reads the answer aloud.
 
 I use Codex, Claude and ChatGPT to analyze requirements, write code and prepare tests. I review changes manually and run automated tests.
 
